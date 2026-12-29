@@ -4849,7 +4849,7 @@ class SearchService:
             elif dim['name'] in self.ANALYTICAL_INTEL_DIMENSIONS:
                 filtered_response = self._filter_news_response(
                     response,
-                    search_days=30
+                    search_days=30,
                     max_results=provider_max_results,
                     keep_unknown=True,
                     deduplicate=False,
