@@ -4812,7 +4812,7 @@ class SearchService:
             provider_index += 1
             
             request_days = (
-                self.ANALYTICAL_INTEL_LOOKBACK_DAYS, 30
+                90
                 if dim['name'] in self.ANALYTICAL_INTEL_DIMENSIONS
                 else search_days
             )
@@ -4849,7 +4849,7 @@ class SearchService:
             elif dim['name'] in self.ANALYTICAL_INTEL_DIMENSIONS:
                 filtered_response = self._filter_news_response(
                     response,
-                    search_days=30,
+                    search_days=90,
                     max_results=provider_max_results,
                     keep_unknown=True,
                     deduplicate=False,
