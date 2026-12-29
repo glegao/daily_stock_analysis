@@ -4780,7 +4780,7 @@ class SearchService:
         
         search_days = self._effective_news_window_days()
         # Keep the existing six-candidate request and retain every admitted result.
-        provider_max_results = 6
+        provider_max_results = 3
 
         logger.info(
             (
